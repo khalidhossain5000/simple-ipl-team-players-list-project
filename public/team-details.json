@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "teamName": "Chennai Super Kings",
+    "Captain": "Ruturaj Gaikwad",
+    "Coach": "Stephen Fleming",
+    "Owner": "Chennai Super Kings Cricket Limited",
+    "Venue": "M. A. Chidambaram Stadium",
+    "primaryColor": "#ffcb05",
+    "secondaryColor": "#1c2232",
+    "logo": "https://documents.iplt20.com/ipl/CSK/logos/Logooutline/CSKoutline.png"
+  },
+  {
+    "id": 2,
+    "teamName": "Delhi Capitals",
+    "Captain": "Axar Patel",
+    "Coach": "Hemang Badani",
+    "Owner": "JSW GMR Cricket Pvt Ltd",
+    "Venue": "Arun Jaitley Stadium",
+    "primaryColor": "#b9251c",
+    "secondaryColor": "#031760",
+    "logo": "https://documents.iplt20.com/ipl/DC/Logos/LogoOutline/DCoutline.png"
+  },
+  {
+    "id": 3,
+    "teamName": "Gujarat Titans",
+    "Captain": "Shubman Gill",
+    "Coach": "Ashish Nehra",
+    "Owner": "Irelia Sports India Private Limited",
+    "Venue": "Narendra Modi Stadium",
+    "primaryColor": "#77c7f2",
+    "secondaryColor": "#0d1a30",
+    "logo": "https://documents.iplt20.com/ipl/GT/Logos/Logooutline/GToutline.png"
+  },
+  {
+    "id": 4,
+    "teamName": "Kolkata Knight Riders",
+    "Captain": "Ajinkya Rahane",
+    "Coach": "Chandrakant Pandit",
+    "Owner": "Knight Riders Sports Private Limited",
+    "Venue": "Eden Gardens",
+    "primaryColor": "#ecc542",
+    "secondaryColor": "#281f4a",
+    "logo": "https://documents.iplt20.com/ipl/KKR/Logos/Logooutline/KKRoutline.png"
+  },
+  {
+    "id": 5,
+    "teamName": "Lucknow Super Giants",
+    "Captain": "Rishabh Pant",
+    "Coach": "Justin Langer",
+    "Owner": "RPSG Sports Private Limited",
+    "Venue": "BRSABV Ekana Cricket Stadium",
+    "primaryColor": "#ffffff",
+    "secondaryColor": "#0248bb",
+    "logo": "https://documents.iplt20.com/ipl/LSG/Logos/Logooutline/LSGoutline.png"
+  },
+  {
+    "id": 6,
+    "teamName": "Mumbai Indians",
+    "Captain": "Hardik Pandya",
+    "Coach": "Mahela Jayawardene",
+    "Owner": "Indiawin Sports Pvt. Ltd",
+    "Venue": "Wankhede Stadium",
+    "primaryColor": "#2d6ab1",
+    "secondaryColor": "#133166",
+    "logo": "https://documents.iplt20.com/ipl/MI/Logos/Logooutline/MIoutline.png"
+  },
+  {
+    "id": 7,
+    "teamName": "Punjab Kings",
+    "Captain": "Shreyas Iyer",
+    "Coach": "Ricky Ponting",
+    "Owner": "K.P.H. Dream Cricket Private Limited",
+    "Venue": "PCA New Stadium, Mullanpur",
+    "primaryColor": "#d71a21",
+    "secondaryColor": "#283765",
+    "logo": "https://documents.iplt20.com/ipl/PBKS/Logos/Logooutline/PBKSoutline.png"
+  },
+  {
+    "id": 8,
+    "teamName": "Rajasthan Royals",
+    "Captain": "Sanju Samson",
+    "Coach": "Rahul Dravid",
+    "Owner": "Royal Multisport Private Limited",
+    "Venue": "Sawai Mansingh Stadium",
+    "primaryColor": "#eb83b5",
+    "secondaryColor": "#04356f",
+    "logo": "https://documents.iplt20.com/ipl/RR/Logos/Logooutline/RRoutline.png"
+  },
+ 
+  {
+    "id": 9,
+    "teamName": "Royal Challengers Bengaluru",
+    "Captain": "Rajat Patidar",
+    "Coach": "Andy Flower",
+    "Owner": "Royal Challengers Sports Private Ltd",
+    "Venue": "M. Chinnaswamy Stadium",
+    "primaryColor": "#2b2a29",
+    "secondaryColor": "#752225",
+    "logo": "https://documents.iplt20.com/ipl/RCB/Logos/Logooutline/RCBoutline.png"
+  },
+  {
+    "id": 10,
+    "teamName": "Sunrisers Hyderabad",
+    "Captain": "Pat Cummins",
+    "Coach": "Daniel Vettori",
+    "Owner": "Sun TV Network Limited",
+    "Venue": "Rajiv Gandhi Intl. Cricket Stadium",
+    "primaryColor": "#f26522",
+    "secondaryColor": "#712323",
+    "logo": "https://documents.iplt20.com/ipl/SRH/Logos/Logooutline/SRHoutline.png"
+  }
+  
+]

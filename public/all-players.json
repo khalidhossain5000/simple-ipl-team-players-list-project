@@ -1,0 +1,1818 @@
+[
+    {
+        "id": 1,
+        "name": "KL Rahul",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/19.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 2,
+        "name": "Donovan Ferreira",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2033.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 3,
+        "name": "Abishek Porel",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1580.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 4,
+        "name": "Tristan Stubbs",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1017.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 5,
+        "name": "Jake Fraser-McGurk",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3115.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 6,
+        "name": "Karun Nair",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/131.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 7,
+        "name": "Faf du Plessis",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/94.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 8,
+        "name": "Axar Patel",
+        "role": "All-Rounder",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/110.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 9,
+        "name": "Sameer Rizvi",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1229.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 10,
+        "name": "Ashutosh Sharma",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3109.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 11,
+        "name": "Darshan Nalkande",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/127.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 12,
+        "name": "Vipraj Nigam",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3560.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 13,
+        "name": "Ajay Mandal",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1931.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 14,
+        "name": "Manvanth Kumar",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3562.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 15,
+        "name": "Tripurana Vijay",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3563.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 16,
+        "name": "Madhav Tiwari",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3561.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 17,
+        "name": "Mitchell Starc",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/31.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 18,
+        "name": "T. Natarajan",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/224.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 19,
+        "name": "Mohit Sharma",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/100.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 20,
+        "name": "Mukesh Kumar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1462.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 21,
+        "name": "Dushmantha Chameera",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/608.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 22,
+        "name": "Kuldeep Yadav",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/14.png",
+        "team": "Delhi"
+    },
+    {
+        "id": 23,
+        "name": "Shubman Gill",
+        "role": "Batter",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/62.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 24,
+        "name": "Sherfane Rutherford",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/122.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 25,
+        "name": "Glenn Phillips",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/635.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 26,
+        "name": "Jos Buttler",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/182.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 27,
+        "name": "Kumar Kushagra",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3101.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 28,
+        "name": "Anuj Rawat",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/534.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 29,
+        "name": "Nishant Sindhu",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/791.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 30,
+        "name": "Mahipal Lomror",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/184.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 31,
+        "name": "Washington Sundar",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/20.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 32,
+        "name": "Mohd. Arshad Khan",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/988.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 33,
+        "name": "Sai Kishore",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/544.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 34,
+        "name": "Jayant Yadav",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/165.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 35,
+        "name": "Karim Janat",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/247.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 36,
+        "name": "B. Sai Sudharsan",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/976.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 37,
+        "name": "Shahrukh Khan",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/590.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 38,
+        "name": "Kagiso Rabada",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/116.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 39,
+        "name": "Mohammed Siraj",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/63.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 40,
+        "name": "Prasidh Krishna",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/150.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 41,
+        "name": "Manav Suthar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2443.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 42,
+        "name": "Gerald Coetzee",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2535.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 43,
+        "name": "Gurnoor Singh Brar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1231.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 44,
+        "name": "Ishant Sharma",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/50.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 45,
+        "name": "Kulwant Khejroliya",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/204.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 46,
+        "name": "Rahul Tewatia",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/120.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 47,
+        "name": "Rashid Khan",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/218.png",
+        "team": "Gujarat"
+    },
+    {
+        "id": 49,
+        "name": "Shubham Dubey",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3112.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 50,
+        "name": "Vaibhav Suryavanshi",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3498.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 51,
+        "name": "Kunal Rathore",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1540.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 52,
+        "name": "Shimron Hetmyer",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/210.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 53,
+        "name": "Yashasvi Jaiswal",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/533.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 54,
+        "name": "Dhruv Jurel",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1004.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 55,
+        "name": "Riyan Parag",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/189.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 48,
+        "name": "Sanju Samson",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/190.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 56,
+        "name": "Nitish Rana",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/148.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 57,
+        "name": "Yudhvir Singh",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/587.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 58,
+        "name": "Jofra Archer",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/181.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 59,
+        "name": "Maheesh Theekshana",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/629.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 60,
+        "name": "Wanindu Hasaranga",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/377.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 61,
+        "name": "Akash Madhwal",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1045.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 62,
+        "name": "Kumar Kartikeya Singh",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1015.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 63,
+        "name": "Tushar Deshpande",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/539.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 64,
+        "name": "Fazalhaq Farooqi",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1011.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 65,
+        "name": "Kwena Maphaka",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/801.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 66,
+        "name": "Ashok Sharma",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/980.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 67,
+        "name": "Sandeep Sharma",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/220.png",
+        "team": "Rajasthan"
+    },
+    {
+        "id": 68,
+        "name": "Shreyas Iyer",
+        "role": "Batter",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/12.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 69,
+        "name": "Nehal Wadhera",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1541.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 70,
+        "name": "Vishnu Vinod",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/581.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 72,
+        "name": "Harnoor Pannu",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/784.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 73,
+        "name": "Pyla Avinash",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3573.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 74,
+        "name": "Shashank Singh",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/191.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 71,
+        "name": "Josh Inglis",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/647.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 75,
+        "name": "Prabhsimran Singh",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/137.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 76,
+        "name": "Marcus Stoinis",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/23.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 77,
+        "name": "Glenn Maxwell",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/28.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 78,
+        "name": "Harpreet Brar",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/130.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 79,
+        "name": "Marco Jansen",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/586.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 80,
+        "name": "Azmatullah Omarzai",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1354.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 81,
+        "name": "Priyansh Arya",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3571.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 82,
+        "name": "Aaron Hardie",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2704.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 83,
+        "name": "Musheer Khan",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2813.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 84,
+        "name": "Suryansh Shedge",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2146.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 85,
+        "name": "Arshdeep Singh",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/125.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 86,
+        "name": "Yuzvendra Chahal",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/10.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 87,
+        "name": "Vyshak Vijay Kumar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2034.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 88,
+        "name": "Yash Thakur",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1550.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 89,
+        "name": "Lockie Ferguson",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/69.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 90,
+        "name": "Kuldeep Sen",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1005.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 91,
+        "name": "Xavier Bartlett",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3572.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 92,
+        "name": "Pravin Dubey",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/548.png",
+        "team": "Punjab"
+    },
+    {
+        "id": 93,
+        "name": "Rinku Singh",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/152.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 96,
+        "name": "Angkrish Raghuvanshi",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/787.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 97,
+        "name": "Rovman Powell",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/329.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 98,
+        "name": "Manish Pandey",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/16.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 100,
+        "name": "Ajinkya Rahane",
+        "role": "Batter",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/44.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 94,
+        "name": "Quinton de Kock",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/170.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 95,
+        "name": "Rahmanullah Gurbaz",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/641.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 99,
+        "name": "Luvnith Sisodia",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1009.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 101,
+        "name": "Venkatesh Iyer",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/584.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 102,
+        "name": "Anukul Roy",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/160.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 103,
+        "name": "Moeen Ali",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/206.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 104,
+        "name": "Ramandeep Singh",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/991.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 105,
+        "name": "Andre Russell",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/141.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 106,
+        "name": "Anrich Nortje",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/142.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 107,
+        "name": "Vaibhav Arora",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/583.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 108,
+        "name": "Mayank Markande",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/87.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 109,
+        "name": "Spencer Johnson",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2518.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 110,
+        "name": "Chetan Sakariya",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/592.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 111,
+        "name": "Harshit Rana",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1013.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 112,
+        "name": "Sunil Narine",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/156.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 113,
+        "name": "Varun Chakravarthy",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/140.png",
+        "team": "Kolkata"
+    },
+    {
+        "id": 115,
+        "name": "Atharva Taide",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1001.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 116,
+        "name": "Abhinav Manohar",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/974.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 117,
+        "name": "Aniket Verma",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3576.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 118,
+        "name": "Sachin Baby",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/599.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 120,
+        "name": "Travis Head",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/37.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 114,
+        "name": "Ishan Kishan",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/164.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 119,
+        "name": "Heinrich Klaasen",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/202.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 121,
+        "name": "Harshal Patel",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/114.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 122,
+        "name": "Wiaan Mulder",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/630.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 123,
+        "name": "Kamindu Mendis",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/627.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 124,
+        "name": "Abhishek Sharma",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/212.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 125,
+        "name": "Nitish Kumar Reddy",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1944.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 126,
+        "name": "Mohammad Shami",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/47.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 127,
+        "name": "Rahul Chahar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/171.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 128,
+        "name": "Adam Zampa",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/24.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 129,
+        "name": "Simarjeet Singh",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/622.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 130,
+        "name": "Zeeshan Ansari",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3575.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 131,
+        "name": "Jaydev Unadkat",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/180.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 132,
+        "name": "Eshan Malinga",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3339.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 133,
+        "name": "Pat Cummins",
+        "role": "Bowler",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/33.png",
+        "team": "Hyderabad"
+    },
+    {
+        "id": 134,
+        "name": "Rajat Patidar",
+        "role": "Batter",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/597.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 135,
+        "name": "Virat Kohli",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 138,
+        "name": "Devdutt Padikkal",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/200.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 139,
+        "name": "Swastik Chhikara",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3102.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 136,
+        "name": "Phil Salt",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1220.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 137,
+        "name": "Jitesh Sharma",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1000.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 140,
+        "name": "Liam Livingstone",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/183.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 141,
+        "name": "Krunal Pandya",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/17.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 142,
+        "name": "Swapnil Singh",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1483.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 143,
+        "name": "Tim David",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "documents.iplt20.com/ipl/IPLHeadshot2025/636.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 144,
+        "name": "Romario Shepherd",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/371.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 145,
+        "name": "Manoj Bhandage",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1485.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 146,
+        "name": "Jacob Bethell",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/869.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 147,
+        "name": "Josh Hazlewood",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/36.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 148,
+        "name": "Rasikh Dar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/172.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 149,
+        "name": "Suyash Sharma",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1932.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 150,
+        "name": "Bhuvneshwar Kumar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/15.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 151,
+        "name": "Nuwan Thushara",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/813.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 152,
+        "name": "Lungi Ngidi",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/99.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 153,
+        "name": "Abhinandan Singh",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3574.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 154,
+        "name": "Mohit Rathee",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1935.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 155,
+        "name": "Yash Dayal",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/978.png",
+        "team": "Bengaluru"
+    },
+    {
+        "id": 156,
+        "name": "Rohit Sharma",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/6.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 157,
+        "name": "Suryakumar Yadav",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/174.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 161,
+        "name": "N. Tilak Varma",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/993.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 162,
+        "name": "Bevon-John Jacobs",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3567.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 158,
+        "name": "Robin Minz",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3103.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 159,
+        "name": "Ryan Rickelton",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/743.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 160,
+        "name": "Shrijith Krishnan",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3570.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 163,
+        "name": "Naman Dhir",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3107.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 164,
+        "name": "Will Jacks",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1941.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 165,
+        "name": "Mitchell Santner",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/75.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 166,
+        "name": "Raj Angad Bawa",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/781.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 167,
+        "name": "Vignesh Puthur",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3566.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 168,
+        "name": "Hardik Pandya",
+        "role": "All-Rounder",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/54.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 169,
+        "name": "Trent Boult",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/66.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 170,
+        "name": "Karn Sharma",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/98.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 171,
+        "name": "Deepak Chahar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/91.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 172,
+        "name": "Mujeeb Ur Rahman",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3569.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 173,
+        "name": "Ashwani Kumar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/574.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 174,
+        "name": "Reece Topley",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3568.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 175,
+        "name": "Venkata Satyanarayana Penmetsa",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/585.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 176,
+        "name": "Arjun Tendulkar",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/134.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 177,
+        "name": "Lizaad Williams",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3107.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 178,
+        "name": "Jasprit Bumrah",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/9.png",
+        "team": "Mumbai"
+    },
+    {
+        "id": 179,
+        "name": "Ruturaj Gaikwad",
+        "role": "Batter",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/102.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 181,
+        "name": "Devon Conway",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/601.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 182,
+        "name": "Rahul Tripathi",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/188.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 183,
+        "name": "Shaik Rasheed",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/778.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 184,
+        "name": "Vansh Bedi",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3558.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 185,
+        "name": "Andre Siddarth",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3157.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 180,
+        "name": "MS Dhoni",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/57.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 186,
+        "name": "Rachin Ravindra",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/724.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 187,
+        "name": "Ravichandran Ashwin",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/45.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 188,
+        "name": "Vijay Shankar",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/61.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 189,
+        "name": "Sam Curran",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/138.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 190,
+        "name": "Anshul Kamboj",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3106.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 191,
+        "name": "Deepak Hooda",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/215.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 192,
+        "name": "Jamie Overton",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1216.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 193,
+        "name": "Kamlesh Nagarkoti",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/146.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 194,
+        "name": "Ramakrishna Ghosh",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3559.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 195,
+        "name": "Ravindra Jadeja",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/46.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 196,
+        "name": "Shivam Dube",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/211.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 197,
+        "name": "Khaleel Ahmed",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/8.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 198,
+        "name": "Noor Ahmad",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/975.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 199,
+        "name": "Mukesh Choudhary",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/970.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 200,
+        "name": "Gurjapneet Singh",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2256.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 201,
+        "name": "Nathan Ellis",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2256.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 202,
+        "name": "Shreyas Gopal",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/633.png",
+        "team": "Chennai"
+    },
+    {
+        "id": 203,
+        "name": "Matheesha Pathirana",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1014.png",
+        "team": "Chennai"
+    },
+     {
+        "id": 205,
+        "name": "David Miller",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/128.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 206,
+        "name": "Aiden Markram",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/287.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 207,
+        "name": "Aryan Juyal",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/990.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 208,
+        "name": "Himmat Singh",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/203.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 209,
+        "name": "Matthew Breetzke",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2805.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 210,
+        "name": "Nicholas Pooran",
+        "role": "Batter",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/136.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 204,
+        "name": "Rishabh Pant",
+        "role": "Wicketkeeper-Batter",
+        "isCaptain": true,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/18.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 211,
+        "name": "Mitchell Marsh",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/40.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 212,
+        "name": "Abdul Samad",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/525.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 213,
+        "name": "Shahbaz Ahamad",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/523.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 214,
+        "name": "Yuvraj Chaudhary",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3564.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 215,
+        "name": "Rajvardhan Hangargekar",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/783.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 216,
+        "name": "Arshin Kulkarni",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2788.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 217,
+        "name": "Ayush Badoni",
+        "role": "All-Rounder",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/985.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 218,
+        "name": "Avesh Khan",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/109.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 219,
+        "name": "Akash Deep",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1007.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 220,
+        "name": "M Siddharth",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/532.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 221,
+        "name": "Digvesh Singh",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3565.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 222,
+        "name": "Akash Singh",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/535.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 223,
+        "name": "Shamar Joseph",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/3105.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 224,
+        "name": "Prince Yadav",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1225.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 225,
+        "name": "Mayank Yadav",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2024/987.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 226,
+        "name": "Shardul Thakur",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/105.png",
+        "team": "Lucknow"
+    },
+    {
+        "id": 227,
+        "name": "Ravi Bishnoi",
+        "role": "Bowler",
+        "isCaptain": false,
+        "image": "https://documents.iplt20.com/ipl/IPLHeadshot2025/520.png",
+        "team": "Lucknow"
+    }
+]
